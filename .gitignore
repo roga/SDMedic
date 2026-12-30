@@ -1,0 +1,11 @@
+build/
+.DS_Store
+*.img
+*.dmg
+*.p12
+*.p8
+*.key
+*.mobileprovision
+*.sqlite*
+*.resume
+*.bad-offsets.json
